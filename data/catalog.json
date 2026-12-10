@@ -1,0 +1,22 @@
+[
+  { "id": "pakcoy",      "name": "Pakcoi hidroponik",   "unit": "250 g",     "price": 12000, "category": "sayur", "tag": "Hidroponik", "emoji": "🥬" },
+  { "id": "bayam",       "name": "Bayam hijau",         "unit": "1 ikat",    "price": 6000,  "category": "sayur", "tag": "Segar",      "emoji": "🌿" },
+  { "id": "kangkung",    "name": "Kangkung",            "unit": "1 ikat",    "price": 5000,  "category": "sayur", "tag": "Segar",      "emoji": "🥗" },
+  { "id": "brokoli",     "name": "Brokoli",             "unit": "300 g",     "price": 15000, "category": "sayur", "tag": "Segar",      "emoji": "🥦" },
+  { "id": "wortel",      "name": "Wortel",              "unit": "500 g",     "price": 9000,  "category": "sayur", "tag": "Segar",      "emoji": "🥕" },
+  { "id": "tomat",       "name": "Tomat merah",         "unit": "500 g",     "price": 10000, "category": "sayur", "tag": "Segar",      "emoji": "🍅" },
+  { "id": "bawang-merah","name": "Bawang merah",        "unit": "250 g",     "price": 11000, "category": "bumbu", "tag": "Dapur",      "emoji": "🧅" },
+  { "id": "bawang-putih","name": "Bawang putih",        "unit": "250 g",     "price": 9000,  "category": "bumbu", "tag": "Dapur",      "emoji": "🧄" },
+  { "id": "cabai",       "name": "Cabai rawit",         "unit": "100 g",     "price": 7000,  "category": "bumbu", "tag": "Dapur",      "emoji": "🌶️" },
+  { "id": "telur",       "name": "Telur ayam negeri",   "unit": "6 butir",   "price": 18000, "category": "susu-telur", "tag": "Segar", "emoji": "🥚" },
+  { "id": "susu",        "name": "Susu segar plain",    "unit": "1 liter",   "price": 22000, "category": "susu-telur", "tag": "Dingin", "emoji": "🥛" },
+  { "id": "yogurt",      "name": "Yogurt plain",        "unit": "500 g",     "price": 25000, "category": "susu-telur", "tag": "Dingin", "emoji": "🥣" },
+  { "id": "tahu",        "name": "Tahu putih",          "unit": "10 pcs",    "price": 8000,  "category": "protein", "tag": "Segar",    "emoji": "⬜" },
+  { "id": "tempe",       "name": "Tempe",               "unit": "1 papan",   "price": 7000,  "category": "protein", "tag": "Segar",    "emoji": "🟫" },
+  { "id": "ayam",        "name": "Dada ayam fillet",    "unit": "500 g",     "price": 35000, "category": "protein", "tag": "Dingin",   "emoji": "🍗" },
+  { "id": "roti",        "name": "Roti tawar gandum",   "unit": "1 bungkus", "price": 17000, "category": "sarapan", "tag": "Baru",     "emoji": "🍞" },
+  { "id": "pisang",      "name": "Pisang cavendish",    "unit": "1 sisir",   "price": 20000, "category": "buah",  "tag": "Segar",      "emoji": "🍌" },
+  { "id": "apel",        "name": "Apel fuji",           "unit": "4 buah",    "price": 28000, "category": "buah",  "tag": "Segar",      "emoji": "🍎" },
+  { "id": "beras",       "name": "Beras pulen",         "unit": "2 kg",      "price": 30000, "category": "pokok", "tag": "Pokok",      "emoji": "🍚" },
+  { "id": "minyak",      "name": "Minyak goreng",       "unit": "1 liter",   "price": 19000, "category": "pokok", "tag": "Pokok",      "emoji": "🫗" }
+]

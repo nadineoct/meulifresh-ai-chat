@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>MeuliFresh</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="phone">
+
+    <!-- ============ HOME ============ -->
+    <section class="screen" id="home">
+      <header class="topbar">
+        <div class="logo">MeuliFresh<span>+</span></div>
+        <div class="topbar-actions">
+          <button class="icon-btn" aria-label="Notifikasi">
+            <svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+          </button>
+          <div class="avatar">Z</div>
+        </div>
+      </header>
+
+      <div class="scroll" id="homeScroll">
+        <div class="deliver">
+          <div class="deliver-to">
+            <svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div><small>Kirim ke</small><b>Kos ▾</b></div>
+          </div>
+          <span class="eta">⏱ 15–30 menit</span>
+        </div>
+
+        <label class="search">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search" placeholder="Cari sayur, telur, susu..." />
+        </label>
+
+        <div class="hero">
+          <div>
+            <p class="eyebrow">SEGAR, TANPA RIBET</p>
+            <h1>Kebutuhan harian, tinggal pilih.</h1>
+            <p class="muted">Yang segar sampai ke rumah, kamu lanjutkan harimu.</p>
+            <button class="btn-primary" data-go="shop">Mulai belanja</button>
+          </div>
+          <div class="hero-art">🥬🥕<br>🍅🥚</div>
+        </div>
+
+        <div class="perks">
+          <span>🌿 Segar terjaga</span><span>📦 Dikemas rapi</span><span>🛡 Belanja aman</span>
+        </div>
+
+        <button class="ai-promo" data-open-chat>
+          <span class="ai-badge">✦</span>
+          <span><b>Bingung mau masak apa?</b><small>Cari ide dan bahan bareng Meuli.</small></span>
+          <span class="chev">›</span>
+        </button>
+
+        <div class="section-head" id="shop"><h2>Segar pilihan hari ini</h2><span class="link">Lihat semua</span></div>
+        <div class="grid" id="productGrid"></div>
+        <div class="spacer"></div>
+      </div>
+
+      <button class="cart-bar hidden" id="cartBar" data-open-cart>
+        <span class="cart-ico">🛍<i id="cartBarCount">0</i></span>
+        <span><small id="cartBarLabel">0 produk di keranjang</small><b id="cartBarTotal">Rp0</b></span>
+        <span class="cart-bar-cta">Lihat keranjang ›</span>
+      </button>
+
+      <nav class="tabbar">
+        <button class="active"><span>⌂</span>Beranda</button>
+        <button><span>▦</span>Jelajahi</button>
+        <button data-open-cart><span class="tab-cart">🛍<i id="tabCount" class="hidden">0</i></span>Keranjang</button>
+        <button><span>☰</span>Pesanan</button>
+        <button><span>◯</span>Akun</button>
+      </nav>
+    </section>
+
+    <!-- ============ CHAT ============ -->
+    <section class="screen hidden" id="chat">
+      <header class="chat-head">
+        <button class="icon-btn" data-back aria-label="Kembali">
+          <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <span class="ai-badge">✦</span>
+        <div>
+          <b>Asisten Meuli</b>
+          <small><i class="dot"></i>Teman belanja kamu</small>
+        </div>
+        <span class="mode-pill" id="modePill"></span>
+      </header>
+      <div class="notice">✦ Rekomendasi contoh dari katalog. Kamu tetap memilih produknya.</div>
+
+      <div class="scroll messages" id="messages"></div>
+
+      <div class="composer">
+        <div class="chips" id="chips">
+          <button>Menu tumis untuk 2 orang</button>
+          <button>Sarapan di bawah Rp50rb</button>
+          <button>Bahan sop sayur hangat</button>
+        </div>
+        <form id="chatForm" class="input-row">
+          <input id="chatInput" placeholder="Tulis kebutuhan belanjamu..." autocomplete="off" />
+          <button type="submit" class="send" aria-label="Kirim">
+            <svg viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4Z"/></svg>
+          </button>
+        </form>
+        <p class="footnote">Saran tidak menambahkan produk tanpa persetujuanmu.</p>
+      </div>
+    </section>
+
+    <!-- ============ CART ============ -->
+    <section class="screen hidden" id="cart">
+      <header class="chat-head">
+        <button class="icon-btn" data-back aria-label="Kembali">
+          <svg viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+        <div><b>Keranjang</b><small id="cartSub">0 produk</small></div>
+      </header>
+      <div class="scroll" id="cartList"></div>
+      <div class="cart-foot">
+        <div class="row"><span>Total produk</span><b id="cartTotal">Rp0</b></div>
+        <p class="muted small">Belum termasuk ongkir dan biaya layanan.</p>
+        <button class="btn-primary wide" id="checkout">Checkout</button>
+      </div>
+    </section>
+
+    <div class="toast hidden" id="toast"><span>✓</span><p id="toastText"></p><button aria-label="Tutup">×</button></div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
