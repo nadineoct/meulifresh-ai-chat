@@ -1,6 +1,6 @@
-# MeuliFresh — Asisten Belanja AI (Gemini)
+# MeuliFresh 
 
-Aplikasi belanja sayur/grosir dengan chatbot **Asisten Meuli** yang merekomendasikan produk dari katalog memakai **Gemini API**.
+Aplikasi belanja sayur/grosir dengan chatbot **Asisten Meuli** yang merekomendasikan produk dari katalog memakai **Gemini API** sebagai salah satu layanan unggulan.
 Rekomendasi tampil sebagai kartu produk: tombol `+` per item, total harga, "Tambahkan N produk", dan "Periksa keranjang".
 
 ## Fitur
